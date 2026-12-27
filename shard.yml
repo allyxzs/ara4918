@@ -1,0 +1,10 @@
+name: ara4918
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Home Ergonomics Guide — Interactive home ergonomics guide with educational guidance, myths and truths and FAQs (ARA 4918, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4918:
+    main: src/main.cr
